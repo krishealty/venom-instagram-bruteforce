@@ -22,7 +22,7 @@ ____    ____  _______ .__   __.   ______   .___  ___.
 printf "\n"
 printf "\n"
 echo
-read -p "[#] Enter Instagram ID/Username : " usrnm
+read -p "[#] Enter Instagram ID/Username : "usrnm
 echo
 inspass=pass.txt
 echo -e "\e[1;31m Loading all passwords... \e[0m"
@@ -32,7 +32,7 @@ then
 echo -e  "$ylo >>> exiting... <<<$rset"        
 else
 
-  instagram-py --username $usrnm --password-list $inspass
+  instagram-py --username $usrnm --password $inspass
 
 echo
 sleep 30.0
